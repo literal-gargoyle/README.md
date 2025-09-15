@@ -38,12 +38,7 @@
 - Designing circuits
 - Making hobby cars
 
----
-
-> I like coding to make the world run.
-
----
 
 Feel free to connect or check out my projects!
 
-discord: _vanze _
+discord: \_vanze\_

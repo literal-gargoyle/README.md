@@ -1,6 +1,4 @@
-# hallo, I'm literal-gargoyle 
-
-**coding is my side project**
+# hallo 👋, I'm literal-gargoyle 
 
 ---
 
@@ -22,9 +20,12 @@
 ---
 
 ### 🚀 Projects
-- [Tetronomical](https://github.com/literal-gargoyle/tetronomical)  
-- [Solitare](https://github.com/literal-gargoyle/solitare)  
-- [Skrybe](https://github.com/literal-gargoyle/skrybe)  
+#### Gargoyle Games
+- [Tetronomical 🧱](https://github.com/literal-gargoyle/tetronomical)
+- [Solitare 🃏](https://github.com/literal-gargoyle/solitare)
+- [Sudoku 🔢](https://github.com/literal-gargoyle/Sudoku)
+#### Stuff I'm just proud of
+- [Skrybe](https://github.com/literal-gargoyle/skrybe) 
 
 ---
 
@@ -37,7 +38,6 @@
 - Climbing
 - Designing circuits
 - Making hobby cars
-
 
 Feel free to connect or check out my projects!
 

@@ -1,4 +1,4 @@
-# hallo 👋, I'm literal-gargoyle 
+# Hi :D 👋, I'm literal-gargoyle 
 
 ---
 
@@ -38,7 +38,10 @@
 - Climbing
 - Designing circuits
 - Making hobby cars
+- Robotics
 
 Feel free to connect or check out my projects!
+
+## Im currently participating in FRC team 9033 in the chesepeake region, as well as aerospace club. So that's cool ig
 
 discord: \_vanze\_

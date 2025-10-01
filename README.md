@@ -1,6 +1,10 @@
 # Hi :D 👋, I'm literal-gargoyle 
 
 ---
+### 📌 Pinned Projects
+- [ferrum | (SPPPM)](https://github.com/literal-gargoyle/ferrum/)
+- [ti-0 | Ti-84 CE → Phone](https://github.com/literal-gargoyle/ti-0/)
+
 
 ### 🛠 Languages
 - Python 55%
@@ -42,6 +46,6 @@
 
 Feel free to connect or check out my projects!
 
-## Im currently participating in FRC team 9033 in the chesepeake region, as well as aerospace club. So that's cool ig
+### I'm currently participating in FRC team 9033 in the Chesepeake region, as well as aerospace club.
 
-discord: \_vanze\_
+Discord: @\_vanze\_
